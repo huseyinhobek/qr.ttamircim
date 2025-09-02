@@ -1,0 +1,54 @@
+Modern ve şık bir Teknik Servis Takip Programı geliştiriyoruz. Web tabanlı olacak ve ileride mobil uygulaması da yapılacağından responsive bir tasarım ile modern bir yapı istiyoruz.
+
+Genel Yapı:
+
+Header & Footer: Tüm sayfalarda standart olarak yer alacak.
+Ana Sayfa (Dashboard):
+Servisteki cihazlar, kasa durumu, veresiye durumu gibi özet bilgileri gösterecek.
+Hızlı Ürün Satışı Butonu: Tıklanınca eklenen ürünlerin satış fiyatlarını gösterecek ve satış işlemi yapılacak.
+Manuel İşlem Butonu: Gelir/Gider olarak herhangi bir işlem eklememizi sağlayacak (ileride Kasa sayfasına işlenecek).
+Teknik Servis Sayfası (3 Alt Sayfa İçerecek):
+
+Kayıt Alma:
+TT Numarası ile sıralı kayıt alınacak.
+Müşteri bilgileri: İsim, Telefon, Marka, Model, Arıza, Tahmini Ücret bilgileri girilecek.
+Servis Listesi:
+Servisteki cihazlar listelenecek (Teslim edilenler görünmeyecek).
+Satıra tıklanınca detaylar açılacak ve Düzenle, Yazdır, WhatsApp butonları olacak.
+Fiş Yazdırma: 8mm termal yazıcıdan çıktı alınabilecek.
+Ön Ödeme: Müşteriden ön ödeme alınırsa otomatik olarak kasa sayfasına işlenecek.
+Veresiye Teslim: Cihazın durumu “Veresiye Teslim Edildi” olarak değişecek ve veresiye sayfasına eklenecek.
+Müşteri Yönetimi:
+Her müşteri cari hesap gibi düşünülecek. Aynı isim ve numara ile birden fazla kayıt açılmayacak.
+"Müşteriler" Butonu: Tüm müşterilerin kayıtları görüntülenecek.
+Tıklanınca müşterinin tüm geçmiş kayıtları, bıraktığı cihazlar, ödediği ve kalan borç miktarı gibi detaylar gösterilecek.
+Ürünler Sayfası:
+
+Stok yönetimi yapılacak.
+Ürün ekleme, çıkarma ve düzenleme işlemleri olacak.
+Ürün bilgileri: Stok numarası, marka, model, stok adedi vb.
+Hızlı Satış Paneli: Ürünler buraya eklenerek hızlıca satış yapılabilecek.
+Personel Yönetimi:
+
+Personel ekleme/çıkarma, yetki belirleme olacak.
+Kullanıcı adı & şifre atanabilecek.
+Yetkilendirme: Sadece yönetici yetkisi olanlar personel işlemlerini yapabilecek.
+Maaş Ödemesi:
+Ödeme yapıldığında “XXX adlı personele maaş ödemesi” olarak kasa sayfasına işlenecek.
+Kasa Sayfası:
+
+Gelir/Gider Yönetimi:
+Ürün satışları, servis işlemleri, personel ödemeleri, manuel giderler (yemek, elektrik, su faturası gibi) işlenebilecek.
+Tüm kasa hareketleri detaylı şekilde listelenecek.
+Veresiye Takip Sayfası:
+
+Veresiye verilen müşterilerin takibi yapılacak.
+Borç miktarı, ödeme günü vb. bilgiler gösterilecek.
+Ödeme günü yaklaşan borçlar kırmızı renkte gösterilecek.
+Tasarım:
+
+Responsive ve modern bir yapı olmalı.
+Kullanıcı dostu, şık bir arayüz hedefleniyor.
+Web sitesi mobil uyumlu olacak, ileride mobil uygulaması da yapılacak.
+Bu yapıyı modern bir frontend & backend yapısı ile oluşturacak şekilde geliştiriyoruz. Performans ve güvenlik ön planda olacak.
+
